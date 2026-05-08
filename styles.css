@@ -3,7 +3,7 @@
     --body-background-color:hsl(210, 46%, 95%);
     
     --container-bg-color:white;
-    --michelle-part-icon-container-color:blue;
+    
     
     --color-of-p:hsl(228, 12%, 48%);
     --color-of-h: hsl(217, 19%, 35%);
@@ -41,14 +41,14 @@ h1,h2{
     font-weight: 700;
 }
 h1{
-    font-size: 18px;
+    font-size: 1.125rem;
 }
 h2{
-    font-size:15px;
+    font-size:0.938rem;
 }
 p{
     color:var(--color-of-p);
-    font-size: 13px;
+    font-size: 0.813rem;
     font-weight: 500;
 }
 .main-container{
@@ -62,10 +62,7 @@ p{
 .foto-container{
     width:100%;
 }
-.foto-settings{
-    width:100%;
-    height:auto;
-}
+
 .foto-settings{
     width: 100%;
     aspect-ratio: 2 / 1; /* Breite : Höhe */
@@ -189,7 +186,7 @@ border-radius: var(--img-border-radius);
     cursor: not-allowed;
 }
 
-@media(min-width:800px){
+@media(min-width:50rem){
   .main-container{
     flex-direction: row;
     align-items: stretch;
